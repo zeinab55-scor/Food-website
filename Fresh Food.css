@@ -1,0 +1,452 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+AU+SA:wght@100..400&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Unna:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+*{
+    padding: 0;
+margin: 0;
+    box-sizing: 0;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    font-family: "Roboto", sans-serif;
+}
+header{
+    height: 100vh;
+}
+header .container img{
+    width: 100px;
+    margin-top: 10px;
+    margin-left: 100px;
+}
+header .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+header ul{
+    list-style: none;
+    display: flex;
+    margin-top: 20px;
+}
+header ul li a{
+    text-decoration: none;
+    margin-left: 40px;
+    color: black;
+}
+header .container aside{
+    display: flex;
+    margin-right: 60px;
+    margin-top: 20px;
+}
+header .contain{
+    
+    margin-top: 10%;
+    margin-left: 7%;
+    display: flex;
+margin-bottom: 200px;
+}
+header .contain h1{
+    font-size: 50px;
+}
+header .contain h1 span{
+    color: rgb(252, 154, 8);
+}
+header .contain p{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    opacity: 0.8;
+    width: 78%;
+}
+header .contain button{
+    width: 110px;
+    height: 30px;
+    color: #fff;
+    background: rgb(252, 154, 8);
+    border: 2px solid rgb(252, 154, 8);
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 40px;
+    margin-bottom: 100px;
+    transition: 0.6s ease;
+}
+header .contain button:hover{
+    color: #000;
+    background: transparent;
+}
+header .container aside p i{
+    width: 30px;
+    cursor: pointer;
+}
+header .container aside p i:hover{
+    color: rgb(252, 154, 8);
+}
+header ul li a:hover{
+    color: rgb(252, 154, 8);
+    border-bottom: 2px solid rgb(252, 154, 8);
+}
+header .contain img{
+    margin-right: 100px;
+    width: 500px;
+    margin-bottom: 300px;
+    
+}
+main #about{
+margin-top: 100px;
+display: flex;
+margin-left: 50px;
+}
+main #about .container img{
+    width: 700px;
+    
+}
+main #about .contain{
+    margin-top: 90px;
+}
+main #about h3{
+    font-size: 50px;
+    margin-bottom: 60px;
+}
+main #about h3 span{
+    color: rgb(252, 154, 8);
+}
+main #about h5{
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+main #about p{
+    opacity: 0.8;
+    width: 80%;
+}
+main #about button{
+    margin-top: 40px;
+    width: 110px;
+    height: 30px;
+    color: #fff;
+    background: rgb(252, 154, 8);
+    border: 2px solid rgb(252, 154, 8);
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.6s ease;
+}
+main #about button:hover{
+    color: #000;
+    background-color: transparent;
+}
+main #menu .above-imge img{
+    width: 300px;
+    margin-left: 65px;
+    opacity: 0.8;
+     cursor: pointer;
+     transition: 0.6s ease;
+}
+main #menu .above-imge img:hover{
+    opacity: 1;
+}
+main #menu .above-imge{
+    display: flex;
+}
+main #menu .above-imge .oo img{
+    height: 300px;
+}
+main #menu .above-conts{
+    display: flex;
+    margin-left: 60px;
+}
+ 
+main #menu .above-conts .icons{
+    display: flex;
+    margin-left: 70px;
+}
+ 
+main #menu .above-conts .icons p i{
+    color: rgb(252, 154, 8);
+    width: 20px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+main #menu .container{
+    margin-left: 43%;
+    margin-top: 100px;
+    margin-bottom: 50px;
+    padding: 20px;
+}
+main #menu .container h3{
+    font-size: 40px;
+}
+main #menu .container h3 span{
+    color: rgb(252, 154, 8);
+}
+main #menu .above-conts h6{
+    font-size: 26px;
+    color: rgb(252, 154, 8);
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 100px;
+}
+main #menu .above-conts .discripe  p{
+    margin-bottom: 10px;
+    opacity: 0.8;
+    width: 78%;
+    margin-left: 10px;
+     
+     }
+main #menu .above-conts h5{
+    margin-bottom: 10px;
+    font-size: 14px;
+    margin-left: 100px;
+}
+main #menu .above-conts .abo{
+    margin-left: 60px;
+}
+main #menu .above-conts .ab{
+    margin-left: 40px;
+}
+main #menu .above-conts button{
+    width: 100px;
+    height: 30px;
+    color: #fff;
+    background-color: #000;
+    border: 2px solid #000;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 70px;
+    margin-bottom: 100px;
+    transition: 0.6s ease;
+}
+main #menu .above-conts button:hover{
+    color: #000;
+    background: transparent;
+}
+main #menu{
+    background-color: rgb(242, 245, 248);
+}
+main #gallary .conteinar{
+    margin-top: 100px;
+    margin-left: 40%;
+    margin-bottom: 20px;
+}
+main #gallary .conteinar h3{
+font-size: 40px;
+color: #fff;
+padding: 20px;
+}
+main #gallary .conteinar h3 span{
+    color: rgb(252, 154, 8);
+}
+main #gallary .contain img{
+    width: 430px;
+    margin-left: 15px;
+    margin-bottom: 10px;
+    opacity: 0.8;
+    cursor: pointer;
+    transition: 0.6s ease;
+}
+main #gallary{
+    background: url(image/offer-background.jpg) center  center/cover fixed no-repeat;
+    margin-bottom: 100px;
+}
+main #gallary .contain img:hover{
+    opacity: 1;
+}
+main #gallary .contain {
+    margin-left: 80px;
+    
+}
+main #review .container{
+    margin-left: 40%;
+    margin-bottom: 50px;
+}
+main #review .container h3{
+font-size: 40px;
+}
+main #review .container h3 span{
+    color: rgb(252, 154, 8);
+}
+main #review .contain img{
+    width: 100px;
+    border-radius: 50px;
+    margin-left: 100px;
+    padding: 10px;
+}
+main #review .contain{
+    display: flex;
+    margin-left: 20px;
+    margin-bottom: 100px;
+}
+main #review .contain .icons{
+    display: flex;
+    margin-left: 110px;
+
+}
+main #review .contain .icons p i{
+    color: rgb(252, 154, 8); width: 20px;
+}
+main #review .contain h4{
+    margin-top: 10px;
+    margin-left: 120px;
+}
+main #review .contain .b p{
+    opacity: 0.8;
+    margin-top: 10px;
+    width: 80%;
+    margin-bottom: 30px;
+    margin-left: 40px;
+}
+main #review .contain div{
+    background: rgb(240, 242, 243);
+    margin: 10px;
+    border-radius: 10px;
+
+}
+main #order .container{
+    margin-left: 40%;
+    margin-bottom: 30px;
+}
+main #order .container h3{
+    font-size: 40px;
+}
+main #order .container h3 span{
+    color: rgb(252, 154, 8);
+    border-bottom: 2px solid rgb(252, 154, 8);
+}
+main #order .contain img{
+    width: 450px;
+    margin-left: 150px;
+    margin-bottom: 100px;
+}
+main #order .contain{
+    display: flex;
+
+}
+main #order .contain .mm{
+    margin-top: 150px;
+    margin-left: 200px;
+}
+main #order .contain .mm .nn .bb{
+    display: flex;
+    justify-content: space-between;
+}
+main #order .contain .mm input{
+    width: 230px;
+    height: 25px;
+    background: rgb(224, 221, 217);
+    border: 2px solid rgb(224, 221, 217);
+    border-radius: 5px;
+}
+  main #order .contain button{
+    width: 100px;
+    height: 30px;
+    color: #fff;
+    background: rgb(252, 154, 8);
+    border: 2px solid rgb(252, 154, 8);
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+    margin-bottom: 100px;
+    transition: 0.6s ease;
+  }
+  main #order .contain button:hover{
+color: #000;
+background: transparent;
+ }
+main #order .contain .bb h6{
+    font-size: 13px;
+}
+main #order{
+    background:url(image/bg2.jpg) center center/cover fixed no-repeat ;
+}
+main #order .contain .mm input:hover{
+    border: 2px solid rgb(252, 154, 8);
+}
+main #kk .container{
+    margin-left: 40%;
+    margin-bottom: 30px;
+    padding: 20px;
+}
+main #kk .container h3{
+    font-size: 40px;
+}
+main #kk .container h3 span{
+    color: rgb(252, 154, 8);
+    border-bottom: 2px solid rgb(252, 154, 8);
+}
+main #kk .contain img{
+    width: 200px;
+    height: 200px;
+    margin-left: 30px;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    border-radius: 150px;
+    padding: 30px;
+    border: 2px solid slategray;
+}
+main #kk{
+    background: url(image/bg1.jpg) center center/cover fixed no-repeat;
+}
+main #kk .contain{
+    margin-left: 140px;
+}
+main #hh{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 100px;
+    background-color: slategray;
+}
+main #hh h3{
+margin: 30px;
+font-size: 25px;
+}
+main #hh .jj p{
+    margin: 30px;
+    margin-left: 100px;
+}
+main #hh .jj h3{
+    margin-left: 90px;
+}
+main #hh a{
+    text-decoration: none;
+    display: block;
+    margin-left: 50px;
+    margin-bottom: 20px;
+    color: #000;
+}
+main #hh a:hover{
+    color: rgb(252, 154, 8);
+    
+}
+main #hh .ll p{
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+main #hh .ff p{
+    margin-left: 50px;
+    margin-bottom: 20px;
+}
+main #hh .icons{
+    display: flex;
+
+}
+main #hh .icons p i{
+    font-size: 20px;
+    width: 30px;
+    cursor: pointer;
+}
+main #hh .icons p i:hover{
+    color: rgb(252, 154, 8);
+}
+main #hh .oo h3{
+    margin-right: 70px;
+}
+main #footer{
+    background: slategray;
+    }
+main #footer p{
+    margin-left: 30%;
+   }
+main #footer p a{
+    color: #fff;
+}
+
+
+
